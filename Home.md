@@ -146,28 +146,28 @@ _Description: Creates a person_
 _Example:_
 ```
  <person>
-                <firstname>Chuck</firstname>
-                <lastname>Norris</lastname>
-                <birthdate>1945-01-01 00:00:00</birthdate>
-                <email>chuck.norris@gmail.com</email>
-                <username>chuck.norris</username>
-                <currentHealth>
-                    <measure>
-                        <measureValue>72.3</measureValue>
-                        <dateRegistered>2016-11-11<dateRegistered>
-                        <measureDefinition>
-                            <measureType>weight</measureType>
-                        </measureDefinition>
-                    </measure>
-                    <measure>
-                        <measureValue>1272.3</measureValue>
-                        <dateRegistered>2016-11-11<dateRegistered>
-                        <measureDefinition>
-                            <measureType>calories</measureType>
-                        </measureDefinition>
-                    </measure>
-                </currentHealth>
-            </person>
+       <firstname>Chuck</firstname>
+       <lastname>Norris</lastname>
+       <birthdate>1945-01-01 00:00:00</birthdate>
+       <email>chuck.norris@gmail.com</email>
+       <username>chuck.norris</username>
+       <currentHealth>
+          <measure>
+               <measureValue>72.3</measureValue>
+               <dateRegistered>2016-11-11<dateRegistered>
+               <measureDefinition>
+                     <measureType>weight</measureType>
+               </measureDefinition>
+          </measure>
+          <measure>
+               <measureValue>1272.3</measureValue>
+               <dateRegistered>2016-11-11<dateRegistered>
+               <measureDefinition>
+                     <measureType>calories</measureType>
+               </measureDefinition>
+          </measure>
+    </currentHealth>
+</person>
 ```
 
  **deletePerson**
@@ -206,12 +206,12 @@ _Description: Saves a new measure for a person_
 _Measure XML strucuture:_
 ```
       <measure>
-                        <measureValue>72.3</measureValue>
-                        <dateRegistered>2016-11-11<dateRegistered>
-                        <measureDefinition>
-                            <measureType>weight</measureType>
-                        </measureDefinition>
-                    </measure>
+          <measureValue>72.3</measureValue>
+          <dateRegistered>2016-11-11<dateRegistered>
+          <measureDefinition>
+               <measureType>weight</measureType>
+          </measureDefinition>
+     </measure>
 ```
 
 **updatePersonMeasure**
