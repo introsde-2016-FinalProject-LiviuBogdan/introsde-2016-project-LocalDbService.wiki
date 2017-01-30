@@ -8,16 +8,20 @@ Requests text/xml are answered via SOAP and produce text/xml responses.
 
 _ General Request Schema:_
 
-`<soap:Envelope`
-`xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"`
-`soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">`
-  `<soap:Body xmlns:m="http://ws.soap.localdb.lifecoach/">`
-  `<m:requestName>`
-  	`<input1>1</input1>`
-         <input2><subelement>Element</subelement></input2>
-  `</m:requestName>`
-`</soap:Body>`
-`</soap:Envelope>`
+```
+<soap:Envelope
+xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">
+  <soap:Body xmlns:m="http://ws.soap.localdb.lifecoach/">
+  <m:requestName>
+  	<input1>1</input1>
+         <input2>
+           <subelement>Element</subelement>
+         </input2>
+  </m:requestName>
+</soap:Body>
+</soap:Envelope>
+```
 
 ### Available SOAP requests:
 All requests follow the request structure above.
@@ -43,14 +47,14 @@ _Description: Update a given goal_
 _Parameters: goal_
 
 _Goal XML minimal structure:_
-
-`<goal>`
-    `<value>10</value>`
-    `<measureDefinition>`
-      `<measureType>weight<measureType>`
-    `</measureDefinition>`
-`</goal>`
-
+```
+<goal>
+    <value>10</value>
+    <measureDefinition>
+      <measureType>weight<measureType>
+    </measureDefinition>
+</goal>
+```
  **createGoal**
 
 _Description: Add a new goal_
@@ -83,14 +87,15 @@ _Description: Update a given achievement_
 _Parameters: achievement_
 
 _Achievement XML structure:_
-
-`<achievement>`
-    `<value>10</value>`
-    `<completed>2010-10-10</completed>`
-    `<measureDefinition>`
-      `<measureType>weight<measureType>`
-    `</measureDefinition>`
-`</achievement>`
+```
+<achievement>
+    <value>10</value>
+    <completed>2010-10-10</completed>
+    <measureDefinition>
+      <measureType>weight<measureType>
+    </measureDefinition>
+</achievement>
+```
 
  **createAchievement**
 
@@ -122,24 +127,25 @@ _Description: Updates specified person (does not touch healthprofile)_
 _Parameters: person_
 
 _Person XML structure:_
-`<person>`
-    `<firstname>Jon</firstname>`
-    `<lastname>Last</lastname>`
-    `<birthdate>2010-10-10</birthdate>`
-    `<currentHealth></currentHealth>
-`</person>`
+```
+<person>
+    <firstname>Jon</firstname>
+    <lastname>Last</lastname>
+    <birthdate>2010-10-10</birthdate>
+    <email>jon.last@gmail.com</email>
+    <currentHealth></currentHealth>
+</person>
+```
 
  **createPerson**
 
 _Description: Creates a person_
 
-   _Produces: text/xml_
-
    _Parameters: person_
 
 _Example:_
-
-` <person>
+```
+ <person>
                 <firstname>Chuck</firstname>
                 <lastname>Norris</lastname>
                 <birthdate>1945-01-01 00:00:00</birthdate>
@@ -161,8 +167,8 @@ _Example:_
                         </measureDefinition>
                     </measure>
                 </currentHealth>
-            </person>`
-`
+            </person>
+```
 
  **deletePerson**
 
@@ -198,14 +204,15 @@ _Description: Saves a new measure for a person_
    _Parameters: personId, measure_
 
 _Measure XML strucuture:_
-      `<measure>
+```
+      <measure>
                         <measureValue>72.3</measureValue>
                         <dateRegistered>2016-11-11<dateRegistered>
                         <measureDefinition>
                             <measureType>weight</measureType>
                         </measureDefinition>
-                    </measure>`
-`
+                    </measure>
+```
 
 **updatePersonMeasure**
 
